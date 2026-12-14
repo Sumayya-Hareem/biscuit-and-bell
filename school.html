@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cat school · Biscuit &amp; Bell</title>
+<meta name="claude:search" content="Cat school page for Biscuit &amp; Bell, a sample cat shop. Browse eight short guides on food, litter, scratching, kittens, seniors, play and adopted cats, search a list of foods and plants that are safe or toxic for cats, tick off a first-week checklist and decode cat body language.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;600;700;800&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="school">
+<a class="skip" href="#main" data-skip>Skip to content</a>
+<div class="bar"><div class="wrap bar-in"><span>Free delivery over $40. Pick up in store, ready in 2 hours.</span><span class="bar-note">Sample shop: names, prices and reviews are placeholders.</span></div></div>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="Biscuit and Bell, home">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 17L8.5 3.5 18.5 11zM33 17L31.5 3.5 21.5 11z" fill="#f3b13c"/><circle cx="20" cy="23" r="13.5" fill="#f3b13c"/><path d="M7.5 24h25" stroke="#1a2140" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="27.5" r="2.7" fill="#1a2140"/><path d="M11.5 16.5Q14.5 12.5 19 12" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Biscuit &amp; Bell</span></a>
+    <nav class="links" id="links" aria-label="Main">
+      <a class="m-only" href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="adopt.html">Adopt</a>
+      <a href="services.html">Services</a>
+      <a href="school.html" class="on" aria-current="page">Cat school</a>
+      <a href="community.html">Community</a>
+      <a href="about.html">About</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+    <div class="nav-r">
+      <a class="btn btn-sm book-cta" href="services.html">Book a service</a>
+      <button class="iconbtn" id="cartBtn" type="button" aria-label="Open basket, 0 items">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="count" id="cartCount" data-n="0">0</span>
+      </button>
+      <button class="iconbtn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<header class="phead" data-sentinel>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Cat school</li></ol></nav>
+    <p class="kick">Cat school</p>
+    <h1 class="ht">Short reads for cat people.</h1>
+    <p class="lead">Guides for new and old cat people, a first-week checklist, a body-language decoder and a quick check for things around the house. <span class="pill" style="background:rgba(255,255,255,.14);color:#fff">Sample articles</span></p>
+    <div class="cta"><a class="btn" href="#guides" data-jump="school">Read a guide</a><a class="btn btn-ghost" href="#safe" data-jump="safeBox">Is it safe for my cat?</a></div>
+  </div>
+  <div class="pcat" data-pcat="grey" data-collar="#f3b13c" aria-hidden="true"></div>
+</header>
+
+<section class="section" id="school" aria-labelledby="schoolH">
+  <div class="wrap">
+    <h2 class="sr" id="schoolH">Guides</h2>
+    <div class="school-layout">
+      <div class="gcards" id="gcards"></div>
+      <aside class="safe" id="safeBox" aria-labelledby="safeH">
+        <h3 id="safeH">Is it safe for my cat?</h3>
+        <label class="field"><span>Type a food, plant or household item</span><input id="sq" type="search" placeholder="Try lilies, tuna or aloe" autocomplete="off"></label>
+        <ul class="slist" id="slist" aria-live="polite"></ul>
+        <p class="fine">General information only. If your cat has eaten something harmful, call your vet or an animal poison hotline straight away.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section todosec" aria-labelledby="todoH">
+  <div class="wrap">
+<div class="sec-head"><h2 id="todoH">Your first-week checklist</h2><p>Bringing a cat home soon? Tick things off as you go. We remember your list on this device.</p></div>
+    <div class="todo-layout">
+      <div class="todo-card">
+        <div class="todo-top"><b id="todoCount" aria-live="polite"></b><button class="linkbtn" id="todoReset" type="button">Start again</button></div>
+        <div class="meterbar" id="todoMeter"><i></i></div>
+        <ul class="todo" id="todo"></ul>
+      </div>
+      <div class="todo-side"><h3>Not sure where to begin?</h3><p>The guide on bringing an adopted cat home walks through the first week, day by day.</p><a class="btn" href="guide.html#rescue-home">Read the guide</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section signsec" aria-labelledby="signH">
+  <div class="wrap">
+<div class="sec-head"><h2 id="signH">What is your cat saying?</h2><p>Cats talk with their whole body. Pick a part of the body to see what it usually means.</p></div>
+    <div class="decoder">
+      <div class="chips" id="signTabs" role="group" aria-label="Part of the body"></div>
+      <ul class="signs" id="signList"></ul>
+      <p class="fine">Read the whole cat, not one signal. If you are unsure, give your cat some space.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 17L8.5 3.5 18.5 11zM33 17L31.5 3.5 21.5 11z" fill="#f3b13c"/><circle cx="20" cy="23" r="13.5" fill="#f3b13c"/><path d="M7.5 24h25" stroke="#1a2140" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="27.5" r="2.7" fill="#1a2140"/></svg><span>Biscuit &amp; Bell</span></a>
+        <p style="max-width:22rem">A neighborhood shop for cats and the people they have trained.</p>
+        <button class="sleeper" id="sleeper" type="button" aria-label="Biscuit is asleep. Press to wake him.">
+          <svg viewBox="0 0 250 130" aria-hidden="true">
+            <text class="z z1" x="34" y="40">z</text><text class="z z2" x="52" y="28">z</text><text class="z z3" x="66" y="17">z</text>
+            <path class="tail" d="M222 100C250 104 252 66 228 60" fill="none" stroke="#f3b13c" stroke-width="18" stroke-linecap="round"/>
+            <g class="breath">
+              <ellipse cx="140" cy="94" rx="92" ry="32" fill="#f3b13c"/>
+              <path d="M120 66q6 14 0 28M148 64q7 15 0 31M176 68q6 13 0 26M204 76q4 10 0 18" stroke="#d98f1f" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M36 76L38 46 62 62zM88 76L88 46 64 62z" fill="#f3b13c"/>
+              <path d="M42 70L43 55 56 64zM83 70L83 55 70 64z" fill="#e88aa1"/>
+              <circle cx="62" cy="88" r="29" fill="#f3b13c"/>
+              <path d="M62 62v8M54 63l2 7M70 63l-2 7" stroke="#d98f1f" stroke-width="3" stroke-linecap="round"/>
+              <path class="shut" d="M45 90q6 6 12 0M67 90q6 6 12 0" stroke="#1a2140" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <g class="open"><ellipse cx="51" cy="89" rx="6.5" ry="7" fill="#ffe9a0"/><ellipse cx="73" cy="89" rx="6.5" ry="7" fill="#ffe9a0"/><ellipse cx="51" cy="89" rx="2" ry="6" fill="#1a2140"/><ellipse cx="73" cy="89" rx="2" ry="6" fill="#1a2140"/></g>
+              <path d="M58 99h8l-4 5z" fill="#e88aa1"/>
+              <path d="M62 104q-4 5-9 3M62 104q4 5 9 3" stroke="#1a2140" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M36 97l-15-3M36 102l-15 4M88 97l15-3M88 102l15 4" stroke="#fff3d0" stroke-width="1.6" stroke-linecap="round"/>
+              <ellipse cx="42" cy="116" rx="14" ry="8" fill="#ffd27a"/><ellipse cx="82" cy="117" rx="14" ry="8" fill="#ffd27a"/>
+            </g>
+          </svg>
+        </button>
+        <p class="sleepnote" id="sleepNote" aria-live="polite">Biscuit is asleep. Please scroll quietly.</p>
+      </div>
+      <div><h4>Shop</h4><ul>
+        <li><a href="shop.html#food">Food</a></li><li><a href="shop.html#litter">Litter</a></li><li><a href="shop.html#toys">Toys</a></li><li><a href="shop.html#scratch-climb">Scratch &amp; climb</a></li><li><a href="shop.html#beds">Beds</a></li></ul></div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="adopt.html">Adopt a cat</a></li><li><a href="services.html">Grooming and boarding</a></li><li><a href="school.html">Cat school</a></li><li><a href="community.html">Community and wall of fame</a></li><li><a href="about.html">About us</a></li></ul></div>
+      <div><h4>Help</h4><ul>
+        <li><a href="visit.html">Opening hours</a></li><li><a href="visit.html">Contact us</a></li><li><button class="linkbtn" style="color:inherit;font-weight:400;text-decoration:none" type="button" id="footCart">Your basket</button></li><li>Delivery over $40 is free</li><li>Returns within 30 days</li></ul></div>
+    </div>
+    <div class="legal"><span>Sample site. Biscuit &amp; Bell is not a real business, and nothing here takes payment or sends email.</span><span id="yr"></span>
+      <button class="linkbtn" id="pawToggle" type="button" style="color:inherit;font-weight:400" hidden>Paw prints: on</button>
+      <details class="credits"><summary>Photo and video credits</summary><p>The adoptable cats, staff, reviewers and wall photographs are by Max Ogden, from <a href="https://github.com/maxogden/cats">github.com/maxogden/cats</a>, where the author states that all the cat photos are BSD licensed (the repository has no separate licence file). Copyright remains with the photographer.</p><p>The product pictures are free-to-use photos from Pexels, linked here to their pages so you can see each photographer: <a href="https://www.pexels.com/photo/9881131/">Salmon dry food</a>, <a href="https://www.pexels.com/photo/25786590/">Kitten food</a>, <a href="https://www.pexels.com/photo/39280321/">Senior food</a>, <a href="https://www.pexels.com/photo/31799670/">Chicken pate</a>, <a href="https://www.pexels.com/photo/13705497/">Tofu litter</a>, <a href="https://www.pexels.com/photo/10672058/">Hooded litter box</a>, <a href="https://www.pexels.com/photo/38151507/">Feather wand</a>, <a href="https://www.pexels.com/photo/34418105/">Catnip mice</a>, <a href="https://www.pexels.com/photo/36560417/">Crinkle tunnel</a>, <a href="https://www.pexels.com/photo/28042328/">Sisal post</a>, <a href="https://www.pexels.com/photo/7725966/">Cat tree</a>, <a href="https://www.pexels.com/photo/2246799/">Cloud bed</a>, <a href="https://www.pexels.com/photo/7725978/">Window perch</a>, <a href="https://www.pexels.com/photo/8881548/">Water fountain</a>, <a href="https://www.pexels.com/photo/16618557/">Slow bowl</a>, <a href="https://www.pexels.com/photo/32094616/">De-shedding brush</a>, <a href="https://www.pexels.com/photo/7732727/">Carrier</a>, <a href="https://www.pexels.com/photo/6752290/">Harness and lead</a>. They are stock photos that stand in for the kind of product, not shots of the exact item.</p><p>The hero slideshow and Bell are Mixkit stock videos under the Mixkit free licence: <a href="https://mixkit.co/free-stock-video/little-cats-lying-on-an-armchair-32471/">Little cats lying on an armchair</a>, <a href="https://mixkit.co/free-stock-video/pet-owner-playing-with-a-cute-cat-1779/">Pet owner playing with a cute cat</a>, <a href="https://mixkit.co/free-stock-video/homeless-kittens-eating-on-the-street-31936/">Homeless kittens eating on the street</a>, <a href="https://mixkit.co/free-stock-video/siamese-cat-inside-a-hat-4103/">Siamese cat inside a hat</a>, <a href="https://mixkit.co/free-stock-video/tenderly-stroking-a-cat-38824/">Tenderly stroking a cat</a>, and, for Bell, <a href="https://mixkit.co/free-stock-video/black-cat-sitting-on-a-white-bed-1537/">Black cat sitting on a white bed</a>. We trimmed each clip, joined the ends so it loops, tinted Bell's window and shrank the files. The cats in them are not Biscuit &amp; Bell's, and &ldquo;Bell&rdquo; is just the name we gave the black cat.</p><p>None of these cats belong to Biscuit &amp; Bell, and the names, captions and products are invented for this sample shop.</p></details></div>
+  </div>
+</footer>
+
+<a class="peek" id="peek" href="adopt.html" aria-label="Meet the cats waiting for homes" aria-hidden="true" tabindex="-1">
+  <span class="say">Looking for a friend?</span>
+  <svg viewBox="0 0 140 96" aria-hidden="true">
+    <path d="M16 96V58C16 34 38 22 70 22s54 12 54 36v38z" fill="#f3b13c"/>
+    <path d="M20 44L14 6 52 28zM120 44L126 6 88 28z" fill="#f3b13c"/>
+    <path d="M24 36L21 17 42 29zM116 36L119 17 98 29z" fill="#e88aa1"/>
+    <path d="M70 26v10M58 27l2 9M82 27l-2 9" stroke="#d98f1f" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="48" cy="54" rx="13" ry="14" fill="#fff4cf"/><ellipse cx="92" cy="54" rx="13" ry="14" fill="#fff4cf"/>
+    <g class="pp"><ellipse cx="48" cy="54" rx="4.5" ry="10.5" fill="#1a2140"/></g><g class="pp"><ellipse cx="92" cy="54" rx="4.5" ry="10.5" fill="#1a2140"/></g>
+    <path d="M64 70h12l-6 7z" fill="#e88aa1"/>
+    <path d="M26 72l-24-4M26 78l-24 5M114 72l24-4M114 78l24 5" stroke="#fff4cf" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="38" cy="94" rx="15" ry="9" fill="#ffd27a"/><ellipse cx="102" cy="94" rx="15" ry="9" fill="#ffd27a"/>
+  </svg>
+</a>
+<div class="toast" id="toast" popover="manual" role="status" aria-live="polite"></div>
+<dialog class="drawer" id="cart" aria-label="Your basket">
+  <div class="cart-head"><h3>Your basket</h3><button class="x inline" data-close type="button" aria-label="Close basket"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot" id="cartFoot"></div>
+</dialog>
+<dialog class="modal" id="codlg" aria-label="Checkout" style="width:min(680px,calc(100% - 1.5rem))"><button class="x" data-close type="button" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="mbody qz" id="codlgBody"></div></dialog>
+
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/data2.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/school.js"></script>
+</body>
+</html>
